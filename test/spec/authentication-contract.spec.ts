@@ -43,7 +43,7 @@ describe('SSO authentication contract (isolated)', () => {
 	let protection: jasmine.SpyObj<AuthenticationProtection>;
 	const principal: Principal = {
 		id: 'principal-id', login: 'person@example.com', type: 'user',
-		name: 'Person', create_timestamp: new Date(),
+		name: 'Person', created_at: new Date(),
 	};
 	const credentials = {
 		code: 'secret-code',
