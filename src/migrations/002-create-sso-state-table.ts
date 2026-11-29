@@ -34,11 +34,6 @@ export class CreateSSOStateTable extends Migration {
 					},
 				},
 				{
-					name: 'created_at',
-					type: ColumnType.TIMESTAMP,
-					required: true,
-				},
-				{
 					name: 'expires_at',
 					type: ColumnType.TIMESTAMP,
 					required: true,
